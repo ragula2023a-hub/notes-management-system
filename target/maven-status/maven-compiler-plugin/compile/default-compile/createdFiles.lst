@@ -1,0 +1,5 @@
+com\example\notes\JsonUtil.class
+com\example\notes\NoteService.class
+com\example\notes\Note.class
+com\example\notes\NotesHandler.class
+com\example\notes\NotesApplication.class

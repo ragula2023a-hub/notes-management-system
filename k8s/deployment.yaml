@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: notes-management-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: notes-management-app
+  template:
+    metadata:
+      labels:
+        app: notes-management-app
+    spec:
+      containers:
+        - name: notes-management-container
+          image: notes-management-system:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8080

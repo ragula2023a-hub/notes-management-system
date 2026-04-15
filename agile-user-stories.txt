@@ -1,0 +1,10 @@
+Agile User Stories
+
+1. As a user, I want to create a note so that I can save information.
+2. As a user, I want to view all notes so that I can track saved content.
+3. As a user, I want to view a note by ID so that I can access a specific note.
+4. As a user, I want to update a note so that I can correct or improve it.
+5. As a user, I want to delete a note so that I can remove unwanted content.
+6. As a developer, I want JUnit tests so that CRUD features are validated automatically.
+7. As a team, I want Jenkins CI/CD so that builds and tests run automatically.
+8. As an operator, I want Docker and Kubernetes deployment so that the application runs consistently.
